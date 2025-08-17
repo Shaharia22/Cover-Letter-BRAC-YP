@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cover Letter — Md Al Shaharia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --text:#1f2937;      /* gray-800 */
+      --muted:#4b5563;     /* gray-600 */
+      --accent:#111827;    /* gray-900 */
+      --page-w:820px;      /* ~A4 readable width */
+    }
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text);
+      background:#f6f8fb;
+      line-height:1.6;
+    }
+    .sheet{
+      max-width:var(--page-w);
+      margin:32px auto;
+      background:#fff;
+      border:1px solid #e5e7eb;
+      border-radius:12px;
+      padding:48px 56px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.04);
+    }
+    header{
+      display:flex;
+      flex-direction:column;
+      gap:4px;
+      padding-bottom:16px;
+      border-bottom:2px solid #eef2f7;
+      margin-bottom:24px;
+    }
+    .name{
+      font-size:20px;
+      font-weight:700;
+      color:var(--accent);
+      letter-spacing:.2px;
+      text-transform:uppercase;
+    }
+    .contact{
+      font-size:14px;
+      color:var(--muted);
+    }
+    .contact a{ color:inherit; text-decoration:none; }
+    .block{ margin-top:22px; }
+    .date, .inside-address, .subject, .body, .closing{ font-size:16px; }
+    .subject{
+      margin-top:18px;
+      font-weight:600;
+    }
+    .salutation, .paragraph{ margin-top:16px; }
+    .paragraph{ text-align:justify; text-justify:inter-word; }
+    .closing{ margin-top:22px; white-space:pre-line; }
+    .signature{ margin-top:40px; }
+    /* Print-friendly */
+    @media print{
+      body{ background:#fff; }
+      .sheet{
+        margin:0;
+        border:none;
+        box-shadow:none;
+        border-radius:0;
+        width:100%;
+        padding:24mm 22mm;  /* comfortable margins for A4 */
+      }
+      a[href]:after{ content:""; } /* hide link URLs in print */
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet" role="document" aria-label="Cover letter">
+    <header>
+      <div class="name">MD AL SHAHARIA</div>
+      <div class="contact">
+        Email: <a href="mailto:shaharia.shovon1@gmail.com">shaharia.shovon1@gmail.com</a> |
+        Phone: <a href="tel:+8801714298729">+8801714298729</a>
+      </div>
+      <div class="contact">Khilkhet, Dhaka 1229</div>
+    </header>
+
+    <section class="block date">
+      15 August 2025
+    </section>
+
+    <section class="block inside-address">
+      Chief People Officer<br>
+      BRAC Centre, 75 Mohakhali, Dhaka-1212.
+    </section>
+
+    <section class="block subject">
+      Subject: Application for Young Professional Position
+    </section>
+
+    <section class="block body">
+      <div class="salutation">Dear Sir,</div>
+
+      <p class="paragraph">
+        I am writing to express my strong interest in the Young Professional position at BRAC. As a dynamic and committed young professional with a Bachelor’s in Urban and Rural Planning (BURP) from Khulna University, I bring a multidisciplinary background that has nurtured both my curiosity and determination to explore solutions until meaningful results are achieved. I am deeply inspired by BRAC’s leadership in innovation, community empowerment and sustainable development, and I am eager to contribute my skills to advance its impactful mission.
+      </p>
+
+      <p class="paragraph">
+        Through my coursework and fieldwork, I have actively engaged in topics such as poverty alleviation, road safety, WASH and social innovation. These works involved conducting surveys, FGDs, leading field research, collecting and analyzing GIS data, and preparing detailed reports. I have two published research papers, one on climate change vulnerability and adaptation in coastal Bangladesh, and another on public health focusing on dengue outbreaks. Both works emphasize sustainability, resilience, and evidence-based solutions to key development challenges.
+      </p>
+
+      <p class="paragraph">
+        Beyond academics, I have consistently proven leadership and teamwork. As the former President of the Onkar Srinuta Cultural Club, I coordinated public events, led diverse teams, and adapted activities in challenging situations, strengthening my resilience and decision-making skills.
+      </p>
+
+      <p class="paragraph">
+        I believe my background aligns closely with BRAC’s core values of curiosity, resilience, purpose, bold thinking, and collaboration. The Young Professional program is a great platform for people like me to learn fast, gain valuable experiences and accelerate professional growth.
+      </p>
+
+      <p class="paragraph">
+        I am eager to bring my research expertise, leadership skills and passion for sustainable development to BRAC’s transformative work. Thank you for considering my application. I look forward to the opportunity to participating in the recruitment test.
+      </p>
+
+     <div class="closing" style="margin-top: 1rem;">
+  <p style="margin: 0;">Yours sincerely,</p>
+  <p class="signature" style="margin: 0;">Md Al Shaharia</p>
+</div>
+    </section>
+  </main>
+</body>
+</html>
